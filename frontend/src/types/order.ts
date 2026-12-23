@@ -16,7 +16,7 @@ export interface SelectedOptionRequest {
 export interface OrderItem {
   id: number;
   orderId: number;
-  menuItemId: number;
+  menuItemId: number | null;
   itemName: string;
   basePrice: number;
   unitPrice: number;

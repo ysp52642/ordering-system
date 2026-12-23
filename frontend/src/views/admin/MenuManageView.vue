@@ -190,7 +190,7 @@ async function toggleAvailable(item: MenuItem) {
 }
 
 async function removeItem(item: MenuItem) {
-  const confirmed = window.confirm(`確定要刪除餐點「${item.name}」嗎？若已有歷史訂單關聯則無法刪除。`);
+  const confirmed = window.confirm(`確定要刪除餐點「${item.name}」嗎？（既有歷史訂單的明細快照將完整保留）`);
   if (!confirmed) return;
   errorMessage.value = '';
   try {

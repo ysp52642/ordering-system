@@ -1,0 +1,16 @@
+[Unit]
+Description=Yimutian Ordering System Backend (Spring Boot 4)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/ordering-backend.env
+WorkingDirectory=/opt/ordering-system/backend
+ExecStart=/usr/bin/java -Xms256m -Xmx512m -jar /opt/ordering-system/backend/target/ordering-backend-1.0.0.jar
+Restart=always
+RestartSec=5
+SuccessExitStatus=143
+
+[Install]
+WantedBy=multi-user.target

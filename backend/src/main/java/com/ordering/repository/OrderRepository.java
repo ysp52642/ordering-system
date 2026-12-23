@@ -238,7 +238,7 @@ public class OrderRepository {
         return new OrderItem(
                 rs.getLong("id"),
                 rs.getLong("order_id"),
-                rs.getLong("menu_item_id"),
+                rs.getObject("menu_item_id", Long.class),
                 rs.getString("item_name"),
                 rs.getBigDecimal("base_price"),
                 rs.getBigDecimal("unit_price"),
