@@ -22,7 +22,7 @@ onMounted(() => {
       <div class="admin-shell__brand">
         <span class="admin-shell__logo">ADMIN</span>
         <div>
-          <h1 class="admin-shell__title">焰木餐酒館</h1>
+          <h1 class="admin-shell__title">一畝田手工拉麵</h1>
           <p class="admin-shell__sub">營運管理後台</p>
         </div>
       </div>

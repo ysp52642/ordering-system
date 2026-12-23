@@ -42,7 +42,7 @@ function fillDemoCredentials(account: string) {
   <div class="login-page">
     <div class="login-page__card">
       <div class="login-page__header">
-        <span class="login-page__badge">BISTRO ADMIN</span>
+        <span class="login-page__badge">一畝田手工拉麵</span>
         <h1 class="login-page__title">營運後台登入</h1>
         <p class="login-page__subtitle">請輸入員工憑證以存取依角色授權的後台管理功能</p>
       </div>

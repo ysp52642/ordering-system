@@ -124,10 +124,10 @@ onMounted(loadInitialData);
     <header class="menu-page__header">
       <div class="menu-page__header-inner">
         <div class="menu-page__brand">
-          <span class="menu-page__brand-badge">BISTRO</span>
+          <span class="menu-page__brand-badge">手作麵食</span>
           <div>
-            <h1 class="menu-page__brand-title">焰木餐酒館</h1>
-            <p class="menu-page__brand-sub">桌邊掃碼點餐 · 現點現做</p>
+            <h1 class="menu-page__brand-title">一畝田手工拉麵</h1>
+            <p class="menu-page__brand-sub">手作麵食 · 傳統美味 · 掃碼點餐</p>
           </div>
         </div>
 
@@ -213,19 +213,18 @@ onMounted(loadInitialData);
           class="dish-card"
           @click="openItemModal(item)"
         >
-          <div class="dish-card__media">
+          <div v-if="item.imageUrl" class="dish-card__media">
             <img
-              v-if="item.imageUrl"
               :src="item.imageUrl"
               :alt="item.name"
               loading="lazy"
               class="dish-card__img"
             />
-            <div v-else class="dish-card__placeholder">{{ item.name.slice(0, 1) }}</div>
             <span class="dish-card__category-pill">{{ item.categoryName }}</span>
           </div>
 
           <div class="dish-card__content">
+            <span v-if="!item.imageUrl" class="dish-card__inline-cat">{{ item.categoryName }}</span>
             <h2 class="dish-card__title">{{ item.name }}</h2>
             <p class="dish-card__desc">{{ item.description || '主廚精選現做料理。' }}</p>
 
@@ -653,6 +652,16 @@ onMounted(loadInitialData);
     display: flex;
     flex-direction: column;
     gap: $space-xs;
+  }
+
+  &__inline-cat {
+    width: fit-content;
+    padding: 2px 10px;
+    border-radius: $radius-pill;
+    background-color: $color-primary-light;
+    color: $color-primary-dark;
+    font-size: 0.74rem;
+    font-weight: 700;
   }
 
   &__title {

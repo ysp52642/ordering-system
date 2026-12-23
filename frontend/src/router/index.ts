@@ -28,19 +28,19 @@ const router = createRouter({
       path: '/menu',
       name: 'customer-menu',
       component: MenuView,
-      meta: { title: '顧客點餐｜焰木餐酒館' },
+      meta: { title: '顧客點餐｜一畝田手工拉麵' },
     },
     {
       path: '/orders/:orderNo',
       name: 'order-status',
       component: OrderStatusView,
-      meta: { title: '訂單即時進度｜焰木餐酒館' },
+      meta: { title: '訂單即時進度｜一畝田手工拉麵' },
     },
     {
       path: '/admin/login',
       name: 'admin-login',
       component: LoginView,
-      meta: { title: '後台管理登入｜焰木餐酒館' },
+      meta: { title: '後台管理登入｜一畝田手工拉麵' },
     },
     {
       path: '/admin',
